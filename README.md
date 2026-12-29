@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة mkdocs_htmlproofer_plugin للغة APL
 
 مكتبة htmlproofer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `htmlproofer`.
